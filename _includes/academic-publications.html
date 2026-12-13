@@ -1,0 +1,62 @@
+<section id="research" class="reading-section" aria-labelledby="research-title">
+  <div class="section-line">
+    <h2 id="research-title" class="icon-heading">{% include academic-icon.html icon="paper" %} Research</h2>
+    <a href="https://scholar.google.com/citations?user=e96NfoAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" class="section-resource">{% include academic-icon.html icon="scholar" %} Google Scholar ↗</a>
+  </div>
+  <p class="section-description">Embodied agents, multimodal reasoning, and reliable perception.</p>
+  <div class="paper-filter" role="group" aria-label="Filter publications by topic" hidden>
+    <button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button>
+    <button type="button" data-filter="embodied" aria-pressed="false">Embodied AI <span>2</span></button>
+    <button type="button" data-filter="multimodal" aria-pressed="false">Multimodal LLM <span>2</span></button>
+  </div>
+  <p class="visually-hidden filter-status" role="status" aria-live="polite"></p>
+  <div id="publications">
+    <article class="publication" data-topics="embodied" aria-labelledby="mrbench-title">
+      <button class="paper-visual pub-video" type="button" aria-label="Play MRBench Spring Doors demo">
+        <video muted loop playsinline preload="metadata" poster="{{ '/images/papers/mrbench-cover.jpg' | relative_url }}" aria-hidden="true">
+          <source src="{{ '/images/papers/mrbench-demo.mp4' | relative_url }}" type="video/mp4">
+        </video>
+      </button>
+      <div class="paper-content">
+        <div class="paper-venue"><span class="venue-badge">{% include academic-icon.html icon="arxiv" %} arXiv</span><span>2026</span></div>
+        <h3 id="mrbench-title"><a href="https://arxiv.org/abs/2611.32803" target="_blank" rel="noopener noreferrer">MRBench: Benchmarking Physical Necessity Reasoning in Heterogeneous Multi-Robot Manipulation</a></h3>
+        <p class="publication-authors">Yanzhe Chen, Zhijun Cao, <strong>Ruihe An</strong>, Chang Gong, Mike Zheng Shou</p>
+        <div class="paper-links">
+          <a href="https://arxiv.org/abs/2611.32803" target="_blank" rel="noopener noreferrer">{% include academic-icon.html icon="arxiv" %} arXiv:2611.32803</a>
+          <a href="https://showlab.github.io/MRBench/" target="_blank" rel="noopener noreferrer">{% include academic-icon.html icon="external" %} Project Page</a>
+        </div>
+      </div>
+    </article>
+    <article class="publication" data-topics="embodied multimodal" aria-labelledby="survey-title">
+      <a class="paper-visual paper-image-visual papav-thumb" href="https://showlab.github.io/Awesome-Multimodal-Embodied-Agent/" target="_blank" rel="noopener noreferrer" aria-label="PAPAV survey project">
+        <span class="papav-label">PAPAV</span>
+        <img class="paper-artwork" src="{{ '/images/papers/embodied-agents.png' | relative_url }}" alt="Perceive, Anticipate, Plan, Act, and Verify, illustrated for computer use and robot use" width="2050" height="853" loading="lazy" decoding="async">
+      </a>
+      <div class="paper-content">
+        <div class="paper-venue"><span class="venue-badge">{% include academic-icon.html icon="paper" %} Survey</span><span>2026</span></div>
+        <h3 id="survey-title"><a href="https://arxiv.org/abs/2610.30108" target="_blank" rel="noopener noreferrer">Awesome Multimodal Embodied Agents: From Computer-Use to Robot-Use</a></h3>
+        <p class="publication-authors">Yanzhe Chen, Ziyi Yang, Jifeng Zhu, Qiming Huang, <strong>An RuiHe</strong>, Peiyao Xu, Hesen Yang, Runda Liu, Chang Gong, Zhijun Cao, Zechen Bai, Wenzheng Zeng, Yiqi Lin, Guoqiang Liang, Kevin Yuchen Ma, Kevin Qinghong Lin, Mike Zheng Shou<sup>&dagger;</sup> (Show Lab, NUS)</p>
+        <div class="paper-links">
+          <a href="https://arxiv.org/abs/2610.30108" target="_blank" rel="noopener noreferrer">{% include academic-icon.html icon="arxiv" %} arXiv:2610.30108</a>
+          <a href="https://github.com/showlab/Awesome-Multimodal-Embodied-Agent/blob/main/assets/SURVEY_Multimodal_Embodied_Agent.pdf" target="_blank" rel="noopener noreferrer">{% include academic-icon.html icon="pdf" %} PDF</a>
+          <a href="https://showlab.github.io/Awesome-Multimodal-Embodied-Agent/" target="_blank" rel="noopener noreferrer">{% include academic-icon.html icon="external" %} Project Page</a>
+          <a href="https://github.com/showlab/Awesome-Multimodal-Embodied-Agent" target="_blank" rel="noopener noreferrer">{% include academic-icon.html icon="github" %} GitHub</a>
+        </div>
+      </div>
+    </article>
+    <article class="publication" data-topics="multimodal" aria-labelledby="causal-title">
+      <a class="paper-visual paper-image-visual causal-visual" href="https://arxiv.org/abs/2505.19474" target="_blank" rel="noopener noreferrer" aria-label="Read Causal-LLaVA on arXiv">
+        <img class="paper-artwork" src="{{ '/images/papers/causal-llava.png' | relative_url }}" alt="Causal-LLaVA architecture for mitigating multimodal hallucinations" width="1479" height="1024" loading="lazy" decoding="async">
+        <span class="visual-caption">Causal-LLaVA</span>
+      </a>
+      <div class="paper-content">
+        <div class="paper-venue"><span class="venue-badge">{% include academic-icon.html icon="arxiv" %} arXiv</span><span>2025</span></div>
+        <h3 id="causal-title"><a href="https://arxiv.org/abs/2505.19474" target="_blank" rel="noopener noreferrer">Causal-LLaVA: Causal Disentanglement for Mitigating Hallucination in Multimodal Large Language Models</a></h3>
+        <p class="publication-authors">Xinmiao Hu, Chun Wang, <strong>An RuiHe</strong>, ChenYu Shao, Xiaojun Ye, Sheng Zhou, Liangcheng Li (Zhejiang University)</p>
+        <div class="paper-links">
+          <a href="https://arxiv.org/abs/2505.19474" target="_blank" rel="noopener noreferrer">{% include academic-icon.html icon="arxiv" %} arXiv:2505.19474</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>

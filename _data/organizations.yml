@@ -1,0 +1,20 @@
+nus:
+  name: National University of Singapore
+  logo: /images/institutions/nus.png
+  url: https://nus.edu.sg/
+zju:
+  name: Zhejiang University
+  logo: /images/institutions/zju.png
+  url: https://www.zju.edu.cn/
+alibaba:
+  name: Alibaba Tongyi Lab
+  logo: /images/institutions/alibaba.svg
+  url: https://tongyi.aliyun.com/
+ace:
+  name: ACE Robotics
+  logo: /images/institutions/ace.svg
+  url: https://www.acerobotics.com/en/
+unitree:
+  name: Unitree Robotics
+  logo: /images/institutions/unitree.svg
+  url: https://www.unitree.com/

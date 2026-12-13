@@ -1,0 +1,42 @@
+<section id="about" class="profile" aria-labelledby="profile-name">
+  <aside>
+    <div class="portrait-frame">
+      <img src="{{ '/images/portrait-20261125.jpg' | relative_url }}" alt="Portrait of An RuiHe" width="2885" height="3846" fetchpriority="high">
+      <nav class="portrait-dock" aria-label="Contact and profiles">
+        <a href="mailto:{{ site.author.email }}" aria-label="Email An RuiHe" data-hint="Email">{% include academic-icon.html icon="email" %}</a>
+        <a href="https://scholar.google.com/citations?user=e96NfoAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" data-hint="Google Scholar">{% include academic-icon.html icon="scholar" %}</a>
+        <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-hint="GitHub">{% include academic-icon.html icon="github" %}</a>
+      </nav>
+    </div>
+    <div class="profile-meta">
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      <p>National University of Singapore<br>Show Lab · Singapore</p>
+    </div>
+  </aside>
+  <div class="biography">
+    <p class="eyebrow">EMBODIED AI &amp; MULTIMODAL LEARNING</p>
+    <div class="profile-names">
+      <h1 id="profile-name">An RuiHe</h1><span class="chinese-name" lang="zh-CN">安瑞和</span>
+    </div>
+    <p class="profile-role">Andy · MS Student at NUS</p>
+
+  <p>
+    I am an MS student at the <strong>National University of Singapore (NUS)</strong>, working with
+    <a href="https://sites.google.com/view/showlab/home" target="_blank" rel="noopener noreferrer"><strong>Show Lab</strong></a> and advised by
+    Prof. <a href="https://zhen720.github.io/" target="_blank" rel="noopener noreferrer">Mike Zheng Shou</a>.
+    Prior to NUS, I received my B.E. in Computer Science from <strong>Zhejiang University</strong>,
+    where I was advised by Prof. Juncheng Li.
+  </p>
+<p>
+    My research lies at the intersection of <strong>embodied AI</strong>, <strong>multimodal large language models</strong>,
+    and <strong>3D scene understanding</strong>. I am passionate about building AI systems that can perceive,
+    reason about, and act in the physical world. My work includes physical necessity reasoning for heterogeneous
+    multi-robot manipulation (<a href="https://arxiv.org/abs/2611.32803" target="_blank" rel="noopener noreferrer">MRBench</a>),
+    hallucination mitigation in LVLMs, and real-time scene understanding for wearable smart-vision aids.
+  </p>
+
+    <ul class="research-interests" aria-label="Research interests">
+      <li>Embodied AI</li><li>Multimodal LLM</li><li>Computer Vision</li><li>3D Vision</li>
+    </ul>
+  </div>
+</section>
